@@ -8,7 +8,7 @@
 /* ---------- 1. TABEL ----------
    Satu baris satu peserta:  Nama, Nilai
    Urutan dan rank dihitung otomatis. */
-const ROUND = "Biophilic x Brutalism — Final Round Result";
+const ROUND = "SNAPDRUNK RUNWAY 2026 — Final Round Result";
 
 const PESERTA = `
 NyxSkyGray, 3.041
